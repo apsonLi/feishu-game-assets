@@ -1,0 +1,155 @@
+{
+"skeleton": { "hash": "YUZCHKbbRNU", "spine": "4.1.24", "x": -2252.25, "y": -1255.08, "width": 4504.49, "height": 2510.16 },
+"bones": [
+	{ "name": "root", "rotation": 0.05 },
+	{ "name": "DaoYou", "parent": "root", "scaleX": 2.1, "scaleY": 2.6 }
+],
+"slots": [
+	{ "name": "DaoYou", "bone": "DaoYou", "attachment": "DaoYou (1)" },
+	{ "name": "黑色遮罩", "bone": "root" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"DaoYou": {
+				"DaoYou (1)": { "width": 2144, "height": 964 },
+				"DaoYou (2)": { "width": 2144, "height": 964 },
+				"DaoYou (3)": { "width": 2144, "height": 964 },
+				"DaoYou (5)": { "width": 2144, "height": 964 },
+				"DaoYou (7)": { "width": 2144, "height": 964 },
+				"DaoYou (9)": { "width": 2144, "height": 964 },
+				"DaoYou (11)": { "width": 2144, "height": 964 },
+				"DaoYou (13)": { "width": 2144, "height": 964 },
+				"DaoYou (15)": { "width": 2144, "height": 964 },
+				"DaoYou (17)": { "width": 2144, "height": 964 },
+				"DaoYou (19)": { "width": 2144, "height": 964 },
+				"DaoYou (22)": { "width": 2144, "height": 964 },
+				"DaoYou (24)": { "width": 2144, "height": 964 },
+				"DaoYou (26)": { "width": 2144, "height": 964 },
+				"DaoYou (28)": { "width": 2144, "height": 964 },
+				"DaoYou (30)": { "width": 2144, "height": 964 },
+				"DaoYou (31)": { "width": 2144, "height": 964 },
+				"DaoYou (32)": { "width": 2144, "height": 964 },
+				"DaoYou (33)": { "width": 2144, "height": 964 },
+				"DaoYou (34)": { "width": 2144, "height": 964 },
+				"DaoYou (35)": { "width": 2144, "height": 964 },
+				"DaoYou (36)": { "width": 2144, "height": 964 },
+				"DaoYou (37)": { "width": 2144, "height": 964 },
+				"DaoYou (38)": { "width": 2144, "height": 964 },
+				"DaoYou (39)": { "width": 2144, "height": 964 },
+				"DaoYou (40)": { "width": 2144, "height": 964 },
+				"DaoYou (41)": { "width": 2144, "height": 964 },
+				"DaoYou (42)": { "width": 2144, "height": 964 },
+				"DaoYou (43)": { "width": 2144, "height": 964 },
+				"DaoYou (44)": { "width": 2144, "height": 964 },
+				"DaoYou (45)": { "width": 2144, "height": 964 },
+				"DaoYou (46)": { "width": 2144, "height": 964 },
+				"DaoYou (47)": { "width": 2144, "height": 964 },
+				"DaoYou (48)": { "width": 2144, "height": 964 },
+				"DaoYou (49)": { "width": 2144, "height": 964 },
+				"DaoYou (50)": { "width": 2144, "height": 964 },
+				"DaoYou (51)": { "width": 2144, "height": 964 },
+				"DaoYou (52)": { "width": 2144, "height": 964 },
+				"DaoYou (53)": { "width": 2144, "height": 964 },
+				"DaoYou (54)": { "width": 2144, "height": 964 },
+				"DaoYou (55)": { "width": 2144, "height": 964 },
+				"DaoYou (56)": { "width": 2144, "height": 964 },
+				"DaoYou (57)": { "width": 2144, "height": 964 },
+				"DaoYou (58)": { "width": 2144, "height": 964 },
+				"DaoYou (59)": { "width": 2144, "height": 964 },
+				"DaoYou (60)": { "width": 2144, "height": 964 },
+				"DaoYou (61)": { "width": 2144, "height": 964 },
+				"DaoYou (62)": { "width": 2144, "height": 964 },
+				"DaoYou (63)": { "width": 2144, "height": 964 },
+				"DaoYou (64)": { "width": 2144, "height": 964 },
+				"DaoYou (65)": { "width": 2144, "height": 964 },
+				"DaoYou (66)": { "width": 2144, "height": 964 },
+				"DaoYou (67)": { "width": 2144, "height": 964 }
+			},
+			"黑色遮罩": {
+				"黑色遮罩": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 2399.78, -1349.5, -2400.23, -1350.5, -2399.78, 1349.5, 2400.23, 1350.5 ],
+					"hull": 4
+				}
+			}
+		}
+	}
+],
+"events": {
+	"0.9": {}
+},
+"animations": {
+	"Kill": {
+		"slots": {
+			"DaoYou": {
+				"rgba": [
+					{ "time": 1.6667, "color": "fffffff3" }
+				],
+				"attachment": [
+					{},
+					{ "time": 1.6667, "name": "DaoYou (1)" },
+					{ "time": 1.7, "name": "DaoYou (2)" },
+					{ "time": 1.7333, "name": "DaoYou (3)" },
+					{ "time": 1.7667, "name": "DaoYou (5)" },
+					{ "time": 1.8, "name": "DaoYou (7)" },
+					{ "time": 1.8333, "name": "DaoYou (9)" },
+					{ "time": 1.8667, "name": "DaoYou (11)" },
+					{ "time": 1.9, "name": "DaoYou (13)" },
+					{ "time": 1.9333, "name": "DaoYou (15)" },
+					{ "time": 1.9667, "name": "DaoYou (17)" },
+					{ "time": 2, "name": "DaoYou (19)" },
+					{ "time": 2.0333, "name": "DaoYou (22)" },
+					{ "time": 2.0667, "name": "DaoYou (24)" },
+					{ "time": 2.1, "name": "DaoYou (26)" },
+					{ "time": 2.1333, "name": "DaoYou (28)" },
+					{ "time": 2.1667, "name": "DaoYou (30)" },
+					{ "time": 2.2, "name": "DaoYou (31)" },
+					{ "time": 2.2333, "name": "DaoYou (32)" },
+					{ "time": 2.2667, "name": "DaoYou (33)" },
+					{ "time": 2.3, "name": "DaoYou (34)" },
+					{ "time": 2.3333, "name": "DaoYou (35)" },
+					{ "time": 2.3667, "name": "DaoYou (37)" },
+					{ "time": 2.4, "name": "DaoYou (39)" },
+					{ "time": 2.4333, "name": "DaoYou (40)" },
+					{ "time": 2.4667, "name": "DaoYou (41)" },
+					{ "time": 2.5, "name": "DaoYou (42)" },
+					{ "time": 2.5333, "name": "DaoYou (43)" },
+					{ "time": 2.5667, "name": "DaoYou (44)" },
+					{ "time": 2.6, "name": "DaoYou (45)" },
+					{ "time": 2.6333, "name": "DaoYou (46)" },
+					{ "time": 2.6667, "name": "DaoYou (47)" },
+					{ "time": 2.7, "name": "DaoYou (48)" },
+					{ "time": 2.7333, "name": "DaoYou (49)" },
+					{ "time": 2.7667, "name": "DaoYou (50)" },
+					{ "time": 2.8, "name": "DaoYou (51)" },
+					{ "time": 2.8333, "name": "DaoYou (52)" },
+					{ "time": 2.8667, "name": "DaoYou (53)" },
+					{ "time": 2.9, "name": "DaoYou (54)" },
+					{ "time": 2.9333, "name": "DaoYou (55)" },
+					{ "time": 2.9667, "name": "DaoYou (56)" },
+					{ "time": 3, "name": "DaoYou (57)" },
+					{ "time": 3.0333, "name": "DaoYou (58)" },
+					{ "time": 3.0667, "name": "DaoYou (59)" },
+					{ "time": 3.1, "name": "DaoYou (60)" },
+					{ "time": 3.1333, "name": "DaoYou (61)" },
+					{ "time": 3.1667, "name": "DaoYou (62)" },
+					{ "time": 3.2, "name": "DaoYou (63)" },
+					{ "time": 3.2333, "name": "DaoYou (64)" },
+					{ "time": 3.2667, "name": "DaoYou (65)" },
+					{ "time": 3.3, "name": "DaoYou (66)" },
+					{ "time": 3.3333, "name": "DaoYou (67)" }
+				]
+			},
+			"黑色遮罩": {
+				"attachment": [
+					{ "time": 3.6667, "name": "黑色遮罩" }
+				]
+			}
+		}
+	}
+}
+}

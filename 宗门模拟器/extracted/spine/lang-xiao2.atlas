@@ -1,0 +1,90 @@
+
+lang-xiao2.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mao
+  rotate: false
+  xy: 0, 244
+  size: 290, 264
+  orig: 290, 264
+  offset: 0, 0
+  index: -1
+pigu
+  rotate: false
+  xy: 292, 352
+  size: 162, 156
+  orig: 163, 158
+  offset: 0, 1
+  index: -1
+tou
+  rotate: false
+  xy: 0, 75
+  size: 250, 167
+  orig: 252, 168
+  offset: 1, 1
+  index: -1
+weiba
+  rotate: true
+  xy: 292, 222
+  size: 128, 156
+  orig: 128, 156
+  offset: 0, 0
+  index: -1
+youdatui
+  rotate: false
+  xy: 252, 97
+  size: 78, 123
+  orig: 79, 123
+  offset: 1, 0
+  index: -1
+youer
+  rotate: false
+  xy: 412, 108
+  size: 84, 112
+  orig: 84, 112
+  offset: 0, 0
+  index: -1
+youjiao
+  rotate: true
+  xy: 365, 0
+  size: 95, 68
+  orig: 96, 69
+  offset: 1, 1
+  index: -1
+youxiaotui
+  rotate: true
+  xy: 0, 1
+  size: 72, 95
+  orig: 73, 95
+  offset: 1, 0
+  index: -1
+zuodatui
+  rotate: false
+  xy: 332, 97
+  size: 78, 123
+  orig: 79, 123
+  offset: 0, 0
+  index: -1
+zuoer
+  rotate: true
+  xy: 252, 12
+  size: 83, 111
+  orig: 83, 111
+  offset: 0, 0
+  index: -1
+zuojiao
+  rotate: true
+  xy: 435, 12
+  size: 94, 68
+  orig: 96, 69
+  offset: 0, 1
+  index: -1
+zuoxiaotui
+  rotate: true
+  xy: 97, 2
+  size: 71, 95
+  orig: 73, 95
+  offset: 0, 0
+  index: -1

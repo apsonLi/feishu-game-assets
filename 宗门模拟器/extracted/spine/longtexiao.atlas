@@ -1,0 +1,41 @@
+
+longtexiao.png
+size: 576,444
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huxuyou
+  rotate: false
+  xy: 341, 65
+  size: 196, 113
+  orig: 237, 275
+  offset: 41, 37
+  index: -1
+huxuzuo
+  rotate: false
+  xy: 539, 34
+  size: 35, 144
+  orig: 237, 275
+  offset: 8, 40
+  index: -1
+shenti
+  rotate: true
+  xy: 0, 0
+  size: 273, 339
+  orig: 273, 344
+  offset: 0, 5
+  index: -1
+tou
+  rotate: false
+  xy: 358, 180
+  size: 218, 264
+  orig: 237, 275
+  offset: 1, 10
+  index: -1
+weiba
+  rotate: false
+  xy: 0, 275
+  size: 356, 169
+  orig: 356, 169
+  offset: 0, 0
+  index: -1

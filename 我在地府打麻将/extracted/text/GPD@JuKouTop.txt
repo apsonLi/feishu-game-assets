@@ -1,0 +1,104 @@
+{
+"skeleton": { "hash": "ycyL7LUag60", "spine": "4.1.16", "x": -901.83, "y": -817.19, "width": 1926, "height": 1712.01 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "Kou", "parent": "root" },
+	{ "name": "上唇", "parent": "Kou", "x": 2.84, "y": 598.23 },
+	{ "name": "下唇", "parent": "Kou", "x": 35.59, "y": -521.65 }
+],
+"slots": [
+	{ "name": "Cut_All2", "bone": "root", "attachment": "Cut_All" },
+	{ "name": "下唇", "bone": "下唇", "attachment": "下唇" },
+	{ "name": "上唇", "bone": "上唇", "attachment": "上唇" },
+	{ "name": "下牙", "bone": "下唇", "attachment": "下牙" },
+	{ "name": "上牙", "bone": "上唇", "attachment": "上牙" },
+	{ "name": "黑色遮罩", "bone": "root" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"Cut_All2": {
+				"Cut_All": {
+					"type": "clipping",
+					"end": "Cut_All2",
+					"vertexCount": 4,
+					"vertices": [ -2399.83, 1349.95, -2400.05, -1349.84, 2400.17, -1350.04, 2400.01, 1350.04 ]
+				}
+			},
+			"上唇": {
+				"上唇": { "x": 58.32, "y": -208.42, "width": 1926, "height": 1010 }
+			},
+			"上牙": {
+				"上牙": { "x": 11.37, "y": -542.86, "width": 1428, "height": 416 }
+			},
+			"下唇": {
+				"下唇": { "x": -1.75, "y": 134.96, "width": 1853, "height": 861 }
+			},
+			"下牙": {
+				"下牙": { "x": -12.78, "y": 523.5, "width": 1329, "height": 424 }
+			},
+			"黑色遮罩": {
+				"黑色遮罩": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 3000, -1620, -3000, -1620, -3000, 1620, 3000, 1620 ],
+					"hull": 4
+				}
+			}
+		}
+	}
+],
+"events": {
+	"0.85": {},
+	"CameraShake": { "int": 100, "float": 0.2, "string": "10" },
+	"FadeInBlackTop": {},
+	"PlayEffect": {}
+},
+"animations": {
+	"Kill": {
+		"slots": {
+			"黑色遮罩": {
+				"attachment": [
+					{ "time": 3.7, "name": "黑色遮罩" }
+				]
+			}
+		},
+		"bones": {
+			"Kou": {
+				"rotate": [
+					{ "value": 41.89 }
+				],
+				"scale": [
+					{ "x": 3, "y": 3 }
+				]
+			},
+			"下唇": {
+				"translate": [
+					{ "y": -1026.2, "curve": "stepped" },
+					{ "time": 3.5, "y": -1026.2 },
+					{ "time": 3.6667 }
+				]
+			},
+			"上唇": {
+				"translate": [
+					{ "y": 1038.18, "curve": "stepped" },
+					{
+						"time": 3.5,
+						"y": 1038.18,
+						"curve": [ 3.564, 0, 3.588, 0, 3.564, 1035.62, 3.588, 412.1 ]
+					},
+					{ "time": 3.6667 }
+				]
+			}
+		},
+		"events": [
+			{ "name": "PlayEffect" },
+			{ "time": 1.1667, "name": "CameraShake" },
+			{ "time": 2.1667, "name": "CameraShake" },
+			{ "time": 3.7667, "name": "FadeInBlackTop" }
+		]
+	}
+}
+}

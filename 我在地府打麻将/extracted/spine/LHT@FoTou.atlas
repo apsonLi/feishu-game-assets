@@ -1,0 +1,87 @@
+LHT@FoTou.png
+size:2027,2027
+filter:Linear,Linear
+HeYe (1)
+bounds:625,1174,381,317
+offsets:0,1,381,318
+HeYe (10)
+bounds:2,870,400,370
+HeYe (11)
+bounds:402,1768,400,168
+HeYe (12)
+bounds:1540,1699,326,219
+HeYe (13)
+bounds:2,1589,236,226
+offsets:0,0,237,226
+HeYe (14)
+bounds:404,730,460,442
+offsets:0,0,494,442
+HeYe (15)
+bounds:1438,1435,262,347
+rotate:90
+HeYe (16)
+bounds:1918,1895,107,130
+HeYe (17)
+bounds:426,1939,188,86
+HeYe (18)
+bounds:903,1928,129,97
+HeYe (19)
+bounds:616,1938,285,87
+HeYe (2)
+bounds:113,1950,75,311
+rotate:90
+HeYe (20)
+bounds:240,1560,441,206
+offsets:0,0,449,206
+HeYe (21)
+bounds:1406,636,561,515
+HeYe (3)
+bounds:804,1745,305,175
+offsets:0,0,305,176
+HeYe (4)
+bounds:1630,1920,286,105
+HeYe (5)
+bounds:988,1493,448,247
+HeYe (6)
+bounds:1034,1922,103,594
+rotate:90
+HeYe (7)
+bounds:866,686,538,465
+HeYe (8)
+bounds:683,1512,231,303
+rotate:90
+HeYe (9)
+bounds:136,1817,131,264
+offsets:0,0,131,277
+rotate:90
+lianou_2_yanqiu
+bounds:2,1978,47,51
+rotate:90
+lianou_3_yanqiu
+bounds:2,1824,124,132
+rotate:90
+lianou_3_yanzhu
+bounds:55,1973,52,56
+rotate:90
+lianou_4
+bounds:2,109,575,879
+offsets:0,0,575,904
+rotate:90
+lianou_5
+bounds:1008,1153,280,847
+rotate:90
+lianou_6
+bounds:1111,1742,178,427
+rotate:90
+lianou_7
+bounds:2,1242,316,621
+offsets:12,0,328,621
+rotate:90
+
+LHT@FoTou_2.png
+size:1899,1899
+filter:Linear,Linear
+lianou_2
+bounds:2,2,849,1895
+lianou_3
+bounds:853,496,896,1401

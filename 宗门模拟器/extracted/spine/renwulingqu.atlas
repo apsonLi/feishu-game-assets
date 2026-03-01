@@ -1,0 +1,13 @@
+
+renwulingqu.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangxiao
+  rotate: false
+  xy: 0, 0
+  size: 261, 92
+  orig: 261, 92
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,97 @@
+
+snake2.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 208, 81
+  size: 117, 171
+  orig: 117, 171
+  offset: 0, 0
+  index: -1
+had
+  rotate: true
+  xy: 0, 0
+  size: 79, 180
+  orig: 99, 180
+  offset: 0, 0
+  index: -1
+had2
+  rotate: true
+  xy: 327, 165
+  size: 161, 138
+  orig: 161, 138
+  offset: 0, 0
+  index: -1
+hand
+  rotate: false
+  xy: 274, 36
+  size: 29, 43
+  orig: 29, 43
+  offset: 0, 0
+  index: -1
+hand1
+  rotate: true
+  xy: 182, 26
+  size: 53, 90
+  orig: 53, 91
+  offset: 0, 1
+  index: -1
+hand11
+  rotate: true
+  xy: 408, 334
+  size: 49, 57
+  orig: 49, 108
+  offset: 0, 51
+  index: -1
+hand2
+  rotate: false
+  xy: 408, 385
+  size: 78, 111
+  orig: 78, 111
+  offset: 0, 0
+  index: -1
+hand22
+  rotate: false
+  xy: 274, 264
+  size: 49, 62
+  orig: 49, 62
+  offset: 0, 0
+  index: -1
+shetou
+  rotate: true
+  xy: 274, 254
+  size: 8, 36
+  orig: 10, 38
+  offset: 1, 1
+  index: -1
+weiba
+  rotate: false
+  xy: 327, 33
+  size: 149, 130
+  orig: 149, 130
+  offset: 0, 0
+  index: -1
+weiba1
+  rotate: false
+  xy: 0, 81
+  size: 206, 171
+  orig: 206, 171
+  offset: 0, 0
+  index: -1
+wuqi
+  rotate: false
+  xy: 0, 254
+  size: 272, 242
+  orig: 272, 242
+  offset: 0, 0
+  index: -1
+yifu
+  rotate: false
+  xy: 274, 328
+  size: 132, 168
+  orig: 132, 168
+  offset: 0, 0
+  index: -1

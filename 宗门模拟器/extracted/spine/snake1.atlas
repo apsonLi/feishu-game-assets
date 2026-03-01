@@ -1,0 +1,69 @@
+
+snake1.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back
+  rotate: false
+  xy: 0, 212
+  size: 263, 227
+  orig: 263, 227
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 0, 95
+  size: 115, 254
+  orig: 116, 254
+  offset: 0, 0
+  index: -1
+body2
+  rotate: true
+  xy: 411, 0
+  size: 140, 94
+  orig: 140, 94
+  offset: 0, 0
+  index: -1
+body3
+  rotate: true
+  xy: 428, 142
+  size: 72, 82
+  orig: 73, 83
+  offset: 0, 1
+  index: -1
+body4
+  rotate: true
+  xy: 428, 216
+  size: 90, 71
+  orig: 90, 72
+  offset: 0, 0
+  index: -1
+eye1
+  rotate: true
+  xy: 428, 308
+  size: 131, 65
+  orig: 131, 65
+  offset: 0, 0
+  index: -1
+had
+  rotate: true
+  xy: 256, 33
+  size: 147, 153
+  orig: 147, 153
+  offset: 0, 0
+  index: -1
+shenti2
+  rotate: false
+  xy: 265, 182
+  size: 161, 257
+  orig: 161, 257
+  offset: 0, 0
+  index: -1
+tongue
+  rotate: false
+  xy: 495, 394
+  size: 10, 45
+  orig: 10, 45
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,27 @@
+
+4130.png
+size: 767,223
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/gy2
+  rotate: false
+  xy: 226, 7
+  size: 436, 216
+  orig: 455, 279
+  offset: 10, 32
+  index: -1
+images/lizi2
+  rotate: true
+  xy: 664, 119
+  size: 104, 103
+  orig: 104, 103
+  offset: 0, 0
+  index: -1
+images/quan1
+  rotate: false
+  xy: 0, 0
+  size: 224, 223
+  orig: 224, 223
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,258 @@
+
+touxiangkuang-chaifen.png
+size: 900,900
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+di
+  rotate: false
+  xy: 0, 484
+  size: 416, 416
+  orig: 418, 418
+  offset: 1, 1
+  index: -1
+guangdian1
+  rotate: false
+  xy: 418, 752
+  size: 45, 43
+  orig: 51, 49
+  offset: 4, 3
+  index: -1
+guangdian2
+  rotate: false
+  xy: 456, 43
+  size: 51, 55
+  orig: 56, 60
+  offset: 2, 2
+  index: -1
+guangdian3
+  rotate: true
+  xy: 824, 857
+  size: 43, 45
+  orig: 49, 51
+  offset: 3, 3
+  index: -1
+guangdian4
+  rotate: false
+  xy: 0, 91
+  size: 87, 391
+  orig: 94, 396
+  offset: 5, 2
+  index: -1
+h1
+  rotate: true
+  xy: 824, 738
+  size: 37, 39
+  orig: 43, 39
+  offset: 0, 0
+  index: -1
+h2
+  rotate: true
+  xy: 484, 0
+  size: 41, 45
+  orig: 41, 52
+  offset: 0, 2
+  index: -1
+h3
+  rotate: false
+  xy: 355, 0
+  size: 29, 28
+  orig: 38, 35
+  offset: 0, 6
+  index: -1
+hauxin
+  rotate: false
+  xy: 473, 816
+  size: 49, 38
+  orig: 51, 40
+  offset: 1, 1
+  index: -1
+hh1
+  rotate: true
+  xy: 418, 36
+  size: 62, 36
+  orig: 64, 39
+  offset: 0, 2
+  index: -1
+hh2
+  rotate: false
+  xy: 437, 0
+  size: 45, 34
+  orig: 45, 40
+  offset: 0, 6
+  index: -1
+hh3
+  rotate: false
+  xy: 824, 812
+  size: 43, 43
+  orig: 43, 45
+  offset: 0, 2
+  index: -1
+hh4
+  rotate: true
+  xy: 473, 771
+  size: 43, 46
+  orig: 49, 57
+  offset: 0, 11
+  index: -1
+huoshang
+  rotate: true
+  xy: 0, 0
+  size: 89, 176
+  orig: 118, 266
+  offset: 28, 90
+  index: -1
+huoxia
+  rotate: false
+  xy: 178, 5
+  size: 175, 93
+  orig: 175, 94
+  offset: 0, 0
+  index: -1
+huoxian/05-huoyan_00
+  rotate: true
+  xy: 719, 177
+  size: 184, 128
+  orig: 300, 230
+  offset: 56, 47
+  index: -1
+huoxian/05-huoyan_01
+  rotate: false
+  xy: 639, 48
+  size: 184, 127
+  orig: 300, 230
+  offset: 57, 48
+  index: -1
+huoxian/05-huoyan_02
+  rotate: false
+  xy: 531, 374
+  size: 186, 129
+  orig: 300, 230
+  offset: 56, 48
+  index: -1
+huoxian/05-huoyan_03
+  rotate: false
+  xy: 548, 505
+  size: 186, 130
+  orig: 300, 230
+  offset: 56, 48
+  index: -1
+huoxian/05-huoyan_04
+  rotate: true
+  xy: 736, 551
+  size: 185, 131
+  orig: 300, 230
+  offset: 56, 48
+  index: -1
+huoxian/05-huoyan_05
+  rotate: true
+  xy: 418, 548
+  size: 188, 128
+  orig: 300, 230
+  offset: 56, 48
+  index: -1
+huoxian/05-huoyan_06
+  rotate: true
+  xy: 736, 363
+  size: 186, 130
+  orig: 300, 230
+  offset: 56, 48
+  index: -1
+huoxian/05-huoyan_07
+  rotate: false
+  xy: 531, 244
+  size: 186, 128
+  orig: 300, 230
+  offset: 57, 48
+  index: -1
+huoxian/05-huoyan_08
+  rotate: false
+  xy: 548, 637
+  size: 186, 132
+  orig: 300, 230
+  offset: 56, 48
+  index: -1
+huoxian/05-huoyan_09
+  rotate: true
+  xy: 509, 56
+  size: 186, 128
+  orig: 300, 230
+  offset: 57, 48
+  index: -1
+l1
+  rotate: true
+  xy: 418, 507
+  size: 39, 37
+  orig: 41, 38
+  offset: 0, 0
+  index: -1
+l2
+  rotate: false
+  xy: 386, 0
+  size: 49, 31
+  orig: 51, 33
+  offset: 1, 2
+  index: -1
+l3
+  rotate: true
+  xy: 418, 797
+  size: 29, 47
+  orig: 29, 47
+  offset: 0, 0
+  index: -1
+l4
+  rotate: false
+  xy: 824, 777
+  size: 41, 33
+  orig: 41, 33
+  offset: 0, 0
+  index: -1
+l5
+  rotate: false
+  xy: 386, 33
+  size: 30, 65
+  orig: 30, 65
+  offset: 0, 0
+  index: -1
+mingpai
+  rotate: true
+  xy: 531, 771
+  size: 129, 291
+  orig: 131, 294
+  offset: 1, 2
+  index: -1
+w1
+  rotate: false
+  xy: 418, 865
+  size: 51, 35
+  orig: 51, 35
+  offset: 0, 0
+  index: -1
+w2
+  rotate: true
+  xy: 418, 828
+  size: 35, 50
+  orig: 35, 51
+  offset: 0, 0
+  index: -1
+w3
+  rotate: true
+  xy: 473, 856
+  size: 44, 52
+  orig: 44, 52
+  offset: 0, 0
+  index: -1
+w4
+  rotate: true
+  xy: 355, 30
+  size: 68, 29
+  orig: 68, 29
+  offset: 0, 0
+  index: -1
+xiguanghuan
+  rotate: false
+  xy: 89, 100
+  size: 382, 382
+  orig: 384, 384
+  offset: 1, 1
+  index: -1

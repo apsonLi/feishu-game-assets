@@ -1,0 +1,36 @@
+{
+"skeleton": { "hash": "nHdd4ntLotI", "spine": "4.1.16" },
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "黑色遮罩", "bone": "root" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"黑色遮罩": {
+				"黑色遮罩": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 3000, -1350, -3000, -1350, -3000, 1350, 3000, 1350 ],
+					"hull": 4
+				}
+			}
+		}
+	}
+],
+"animations": {
+	"Kill": {
+		"slots": {
+			"黑色遮罩": {
+				"attachment": [
+					{ "time": 2.6667, "name": "黑色遮罩" }
+				]
+			}
+		}
+	}
+}
+}

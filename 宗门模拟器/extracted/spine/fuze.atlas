@@ -1,0 +1,69 @@
+
+fuze.png
+size: 698,950
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/dianliang_gy1
+  rotate: false
+  xy: 655, 907
+  size: 43, 43
+  orig: 51, 51
+  offset: 4, 4
+  index: -1
+images/dianliang_gy2
+  rotate: false
+  xy: 603, 514
+  size: 93, 93
+  orig: 93, 93
+  offset: 0, 0
+  index: -1
+images/dianliang_gy3
+  rotate: true
+  xy: 559, 52
+  size: 113, 114
+  orig: 115, 114
+  offset: 1, 0
+  index: -1
+images/dianliang_lizi1
+  rotate: false
+  xy: 655, 873
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+images/dianliangquan
+  rotate: false
+  xy: 559, 167
+  size: 125, 124
+  orig: 125, 124
+  offset: 0, 0
+  index: -1
+images/zi2
+  rotate: false
+  xy: 0, 293
+  size: 601, 314
+  orig: 864, 521
+  offset: 134, 101
+  index: -1
+images/zi3
+  rotate: false
+  xy: 0, 609
+  size: 653, 341
+  orig: 864, 521
+  offset: 101, 94
+  index: -1
+images/zi4
+  rotate: false
+  xy: 0, 0
+  size: 557, 291
+  orig: 864, 521
+  offset: 163, 110
+  index: -1
+images/zi1
+  rotate: false
+  xy: 0, 0
+  size: 557, 291
+  orig: 864, 521
+  offset: 163, 110
+  index: -1

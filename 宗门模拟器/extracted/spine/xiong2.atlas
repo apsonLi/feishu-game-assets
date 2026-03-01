@@ -1,0 +1,83 @@
+
+xiong2.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mao
+  rotate: false
+  xy: 0, 343
+  size: 251, 158
+  orig: 258, 158
+  offset: 4, 0
+  index: -1
+shentihou
+  rotate: false
+  xy: 173, 87
+  size: 240, 163
+  orig: 241, 166
+  offset: 1, 0
+  index: -1
+shentiqian
+  rotate: false
+  xy: 253, 252
+  size: 244, 249
+  orig: 265, 252
+  offset: 7, 0
+  index: -1
+tou
+  rotate: true
+  xy: 0, 146
+  size: 195, 171
+  orig: 207, 171
+  offset: 6, 0
+  index: -1
+weiba
+  rotate: false
+  xy: 156, 37
+  size: 74, 48
+  orig: 92, 48
+  offset: 1, 0
+  index: -1
+youqiandatui
+  rotate: true
+  xy: 0, 59
+  size: 85, 154
+  orig: 93, 154
+  offset: 2, 0
+  index: -1
+youqianjiao
+  rotate: false
+  xy: 232, 57
+  size: 77, 28
+  orig: 79, 33
+  offset: 1, 0
+  index: -1
+youqianxiaotui
+  rotate: false
+  xy: 173, 256
+  size: 77, 85
+  orig: 79, 85
+  offset: 2, 0
+  index: -1
+zuoqiandatui
+  rotate: false
+  xy: 415, 97
+  size: 86, 153
+  orig: 94, 153
+  offset: 6, 0
+  index: -1
+zuoqianjiao
+  rotate: false
+  xy: 0, 28
+  size: 77, 29
+  orig: 79, 29
+  offset: 1, 0
+  index: -1
+zuoqianxiaotui
+  rotate: false
+  xy: 415, 11
+  size: 76, 84
+  orig: 76, 85
+  offset: 0, 0
+  index: -1

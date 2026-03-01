@@ -1,0 +1,370 @@
+{
+  "skeleton": {
+    "hash": "48DS4DUIFhM6bBZxvfBYKLyRl0c",
+    "spine": "3.8",
+    "x": -365,
+    "y": 1559.14,
+    "width": 725,
+    "height": 261.86,
+    "images": "./images/",
+    "audio": "D:/wyx/修仙/UI动效/生子标签属性/天赐灵童"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "1",
+      "parent": "root",
+      "x": 2.11,
+      "y": 1706.85
+    },
+    {
+      "name": "2",
+      "parent": "root",
+      "x": 2.11,
+      "y": 1706.85
+    },
+    {
+      "name": "3",
+      "parent": "root",
+      "x": 2.07,
+      "y": 1706.81
+    },
+    {
+      "name": "4",
+      "parent": "root",
+      "x": 2,
+      "y": 1706.87
+    },
+    {
+      "name": "6",
+      "parent": "root",
+      "x": 1.94,
+      "y": 1688.69
+    },
+    {
+      "name": "7",
+      "parent": "root",
+      "x": 1.95,
+      "y": 1688.78
+    },
+    {
+      "name": "8",
+      "parent": "root",
+      "x": 1.85,
+      "y": 1688.76
+    }
+  ],
+  "slots": [
+    {
+      "name": "da",
+      "bone": "6",
+      "attachment": "da"
+    },
+    {
+      "name": "xiao",
+      "bone": "8",
+      "attachment": "xiao"
+    },
+    {
+      "name": "zhong",
+      "bone": "7",
+      "attachment": "zhong"
+    },
+    {
+      "name": "tclt-1",
+      "bone": "2",
+      "attachment": "tclt-1"
+    },
+    {
+      "name": "tclt-2",
+      "bone": "3",
+      "attachment": "tclt-2"
+    },
+    {
+      "name": "tclt",
+      "bone": "1",
+      "attachment": "tclt"
+    },
+    {
+      "name": "tclt 拷贝",
+      "bone": "4",
+      "attachment": "tclt 拷贝"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "tclt 拷贝": {
+          "tclt 拷贝": {
+            "x": -4,
+            "y": 1.63,
+            "width": 644,
+            "height": 191
+          }
+        },
+        "tclt-1": {
+          "tclt-1": {
+            "x": -4.11,
+            "y": 4.15,
+            "width": 680,
+            "height": 200
+          }
+        },
+        "tclt-2": {
+          "tclt-2": {
+            "x": -4.57,
+            "y": 7.69,
+            "width": 725,
+            "height": 213
+          }
+        },
+        "xiao": {
+          "xiao": {
+            "x": -1.35,
+            "y": -13.62,
+            "width": 279,
+            "height": 50
+          }
+        },
+        "tclt": {
+          "tclt": {
+            "x": -4.11,
+            "y": 1.65,
+            "width": 644,
+            "height": 191
+          }
+        },
+        "zhong": {
+          "zhong": {
+            "x": -1.95,
+            "y": -13.14,
+            "width": 662,
+            "height": 233
+          }
+        },
+        "da": {
+          "da": {
+            "x": -1.94,
+            "y": -13.05,
+            "width": 662,
+            "height": 233
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "animation": {
+      "slots": {
+        "tclt": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "xiao": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "tclt-1": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "zhong": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.4,
+              "color": "ffffff7c",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffff7c"
+            },
+            {
+              "time": 1.1667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "tclt-2": {
+          "color": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "da": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.4667,
+              "color": "ffffff7c",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffff7c"
+            },
+            {
+              "time": 0.8333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "tclt 拷贝": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffff70",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4,
+              "color": "ffffff70"
+            },
+            {
+              "time": 0.8333,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "2": {
+          "scale": [
+            {
+              "x": 1.812,
+              "y": 1.812
+            },
+            {
+              "time": 0.1667
+            }
+          ]
+        },
+        "3": {
+          "scale": [
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "time": 0.1667
+            }
+          ]
+        },
+        "4": {
+          "scale": [
+            {
+              "time": 0.4
+            },
+            {
+              "time": 0.8333,
+              "x": 1.355,
+              "y": 1.355
+            }
+          ]
+        },
+        "8": {
+          "scale": [
+            {
+              "time": 0.2667
+            },
+            {
+              "time": 0.7333,
+              "x": 1.957,
+              "y": 0.8
+            }
+          ]
+        },
+        "7": {
+          "scale": [
+            {
+              "time": 0.2667
+            },
+            {
+              "time": 0.7333,
+              "x": 1.957,
+              "y": 0.8
+            }
+          ]
+        },
+        "6": {
+          "scale": [
+            {
+              "time": 0.2667
+            },
+            {
+              "time": 0.7333,
+              "x": 1.957,
+              "y": 0.8
+            }
+          ]
+        }
+      }
+    }
+  }
+}

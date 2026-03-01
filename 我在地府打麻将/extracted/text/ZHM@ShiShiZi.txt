@@ -1,0 +1,41 @@
+{
+"skeleton": { "hash": "a+Z7J6Y/s9A", "spine": "4.1.16", "x": -60, "y": -27, "width": 120, "height": 54 },
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "黑色遮罩", "bone": "root", "attachment": "黑色遮罩" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"黑色遮罩": {
+				"黑色遮罩": { "width": 120, "height": 54 }
+			}
+		}
+	}
+],
+"events": {
+	"CameraShake": { "int": 40, "float": 0.5, "string": "0.7" },
+	"FadeInBlackTop": {},
+	"PlayEffect": {}
+},
+"animations": {
+	"Kill": {
+		"slots": {
+			"黑色遮罩": {
+				"attachment": [
+					{},
+					{ "time": 3, "name": "黑色遮罩" }
+				]
+			}
+		},
+		"events": [
+			{ "name": "PlayEffect" },
+			{ "time": 2.5, "name": "CameraShake" },
+			{ "time": 3, "name": "FadeInBlackTop" }
+		]
+	}
+}
+}

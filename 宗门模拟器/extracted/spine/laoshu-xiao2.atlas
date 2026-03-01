@@ -1,0 +1,27 @@
+
+laoshu-xiao2.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shenti
+  rotate: false
+  xy: 104, 7
+  size: 178, 142
+  orig: 188, 209
+  offset: 7, 66
+  index: -1
+tou
+  rotate: false
+  xy: 284, 0
+  size: 192, 149
+  orig: 192, 149
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: true
+  xy: 0, 55
+  size: 94, 102
+  orig: 94, 104
+  offset: 0, 2
+  index: -1

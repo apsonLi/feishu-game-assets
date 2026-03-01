@@ -1,0 +1,945 @@
+{
+  "skeleton": {
+    "hash": "4j00cVv0TZrOCG7AfM0P5pJdU/A",
+    "spine": "3.8",
+    "x": -518.91,
+    "y": 1461,
+    "width": 1038.8,
+    "height": 531,
+    "images": "./images/",
+    "audio": "D:/wyx/修仙/UI动效/生子标签属性/混沌仙胎"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "zi1",
+      "parent": "root",
+      "x": -8.49,
+      "y": 1699.47
+    },
+    {
+      "name": "zi2",
+      "parent": "root",
+      "x": -8.49,
+      "y": 1699.47
+    },
+    {
+      "name": "zi3",
+      "parent": "root",
+      "x": -8.49,
+      "y": 1699.47
+    },
+    {
+      "name": "zi4",
+      "parent": "root",
+      "x": -8.49,
+      "y": 1699.47
+    },
+    {
+      "name": "quan1",
+      "parent": "root",
+      "length": 200,
+      "x": -8.49,
+      "y": 1699.47,
+      "color": "ff2323ff"
+    },
+    {
+      "name": "quan2",
+      "parent": "root",
+      "length": 200,
+      "x": -8.49,
+      "y": 1699.47,
+      "color": "02b5ffff"
+    },
+    {
+      "name": "quan3",
+      "parent": "root",
+      "length": 200,
+      "x": -8.49,
+      "y": 1699.47,
+      "color": "00ff4bff"
+    },
+    {
+      "name": "hu",
+      "parent": "root",
+      "x": -8.49,
+      "y": 1699.47
+    },
+    {
+      "name": "guang",
+      "parent": "root",
+      "x": -8.49,
+      "y": 1699.47
+    },
+    {
+      "name": "yunzuo1",
+      "parent": "root",
+      "x": -255.69,
+      "y": 1663.42
+    },
+    {
+      "name": "yunzuo2",
+      "parent": "root",
+      "x": -360.75,
+      "y": 1705.65
+    },
+    {
+      "name": "yunyou1",
+      "parent": "root",
+      "x": 254.16,
+      "y": 1666.51
+    },
+    {
+      "name": "yunyou2",
+      "parent": "root",
+      "x": 355.1,
+      "y": 1701.53
+    },
+    {
+      "name": "zuo2",
+      "parent": "root",
+      "x": -364.87,
+      "y": 1665.48
+    },
+    {
+      "name": "zuo1",
+      "parent": "root",
+      "x": -179.47,
+      "y": 1719.04
+    },
+    {
+      "name": "you1",
+      "parent": "root",
+      "x": 65.67,
+      "y": 1655.18
+    },
+    {
+      "name": "you3",
+      "parent": "root",
+      "x": 382.91,
+      "y": 1661.36
+    },
+    {
+      "name": "dian",
+      "parent": "root",
+      "length": 100,
+      "x": -8.25,
+      "y": 1699.83,
+      "color": "0101d5ff"
+    },
+    {
+      "name": "you2",
+      "parent": "root",
+      "x": 202.62,
+      "y": 1713.71
+    },
+    {
+      "name": "yuan",
+      "parent": "root",
+      "length": 100,
+      "x": -8.49,
+      "y": 1699.47,
+      "color": "ff00daff"
+    },
+    {
+      "name": "guang2",
+      "parent": "root",
+      "length": 200,
+      "x": -8.49,
+      "y": 1699.47
+    }
+  ],
+  "slots": [
+    {
+      "name": "hu",
+      "bone": "hu",
+      "attachment": "hu"
+    },
+    {
+      "name": "guang",
+      "bone": "guang",
+      "attachment": "guang"
+    },
+    {
+      "name": "guang2",
+      "bone": "guang2",
+      "attachment": "guang"
+    },
+    {
+      "name": "quan3",
+      "bone": "quan3",
+      "attachment": "quan3"
+    },
+    {
+      "name": "quan2",
+      "bone": "quan2",
+      "attachment": "quan2"
+    },
+    {
+      "name": "quan1",
+      "bone": "quan1",
+      "attachment": "quan1"
+    },
+    {
+      "name": "yunyou1",
+      "bone": "yunyou1",
+      "attachment": "yunyou1"
+    },
+    {
+      "name": "yunyou2",
+      "bone": "yunyou2",
+      "attachment": "yunyou2"
+    },
+    {
+      "name": "yunzuo1",
+      "bone": "yunzuo1",
+      "attachment": "yunzuo1"
+    },
+    {
+      "name": "yunzuo2",
+      "bone": "yunzuo2",
+      "attachment": "yunzuo2"
+    },
+    {
+      "name": "dian",
+      "bone": "dian",
+      "attachment": "dian"
+    },
+    {
+      "name": "yuan",
+      "bone": "yuan",
+      "attachment": "yuan"
+    },
+    {
+      "name": "you3",
+      "bone": "you3",
+      "attachment": "you3"
+    },
+    {
+      "name": "you1",
+      "bone": "you1",
+      "attachment": "you1"
+    },
+    {
+      "name": "zuo2",
+      "bone": "zuo2",
+      "attachment": "zuo2"
+    },
+    {
+      "name": "zuo1",
+      "bone": "zuo1",
+      "attachment": "zuo1"
+    },
+    {
+      "name": "you2",
+      "bone": "you2",
+      "attachment": "you2"
+    },
+    {
+      "name": "zi2",
+      "bone": "zi2",
+      "attachment": "zi2"
+    },
+    {
+      "name": "zi3",
+      "bone": "zi3",
+      "attachment": "zi3"
+    },
+    {
+      "name": "zi1",
+      "bone": "zi1",
+      "attachment": "zi1"
+    },
+    {
+      "name": "zi4",
+      "bone": "zi4",
+      "attachment": "zi4"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "quan1": {
+          "quan1": {
+            "x": 8.49,
+            "y": 3.53,
+            "width": 280,
+            "height": 280
+          }
+        },
+        "quan2": {
+          "quan2": {
+            "x": 8.49,
+            "y": 3.53,
+            "width": 314,
+            "height": 314
+          }
+        },
+        "quan3": {
+          "quan3": {
+            "x": 8.49,
+            "y": 3.53,
+            "width": 372,
+            "height": 372
+          }
+        },
+        "yunyou1": {
+          "yunyou1": {
+            "x": 3.43,
+            "y": 18.32,
+            "width": 222,
+            "height": 102
+          }
+        },
+        "yunyou2": {
+          "yunyou2": {
+            "x": 38.79,
+            "y": 11.07,
+            "width": 252,
+            "height": 143
+          }
+        },
+        "guang2": {
+          "guang": {
+            "x": 16.49,
+            "y": -3.47,
+            "width": 466,
+            "height": 456
+          }
+        },
+        "yuan": {
+          "yuan": {
+            "x": 8.49,
+            "y": 3.53,
+            "width": 286,
+            "height": 286
+          }
+        },
+        "hu": {
+          "hu": {
+            "x": 22.99,
+            "y": 27.03,
+            "width": 569,
+            "height": 531
+          }
+        },
+        "you1": {
+          "you1": {
+            "x": -11.67,
+            "y": -0.18,
+            "width": 158,
+            "height": 80
+          }
+        },
+        "zuo1": {
+          "zuo1": {
+            "x": -6.53,
+            "y": -3.04,
+            "width": 158,
+            "height": 80
+          }
+        },
+        "zuo2": {
+          "zuo2": {
+            "x": -2.13,
+            "y": 3.02,
+            "width": 158,
+            "height": 53
+          }
+        },
+        "zi1": {
+          "zi1": {
+            "x": 8.49,
+            "y": 5.53,
+            "width": 660,
+            "height": 170
+          }
+        },
+        "zi2": {
+          "zi2": {
+            "x": 8.49,
+            "y": 5.53,
+            "width": 698,
+            "height": 178
+          }
+        },
+        "zi3": {
+          "zi3": {
+            "x": 8.99,
+            "y": 6.53,
+            "width": 747,
+            "height": 190
+          }
+        },
+        "zi4": {
+          "zi4": {
+            "x": 8.49,
+            "y": 5.53,
+            "width": 660,
+            "height": 170
+          }
+        },
+        "guang": {
+          "guang": {
+            "x": 16.49,
+            "y": -3.47,
+            "width": 466,
+            "height": 456
+          }
+        },
+        "yunzuo1": {
+          "yunzuo1": {
+            "x": 3.13,
+            "y": 25.26,
+            "width": 222,
+            "height": 102
+          }
+        },
+        "yunzuo2": {
+          "yunzuo2": {
+            "x": -32.16,
+            "y": 8.04,
+            "width": 252,
+            "height": 143
+          }
+        },
+        "dian": {
+          "dian": {
+            "x": 64.25,
+            "y": 129.17,
+            "width": 32,
+            "height": 32
+          }
+        },
+        "you2": {
+          "you2": {
+            "x": -0.85,
+            "y": 3.19,
+            "width": 156,
+            "height": 78
+          }
+        },
+        "you3": {
+          "you3": {
+            "x": -0.91,
+            "y": 7.14,
+            "width": 158,
+            "height": 53
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "animation": {
+      "slots": {
+        "yunyou2": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff21"
+            },
+            {
+              "time": 1,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "zi2": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "dian": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.5,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "hu": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffff7c"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffff98",
+              "curve": 0,
+              "c2": 0.14,
+              "c3": 0.75
+            },
+            {
+              "time": 1.3333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "yunzuo1": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff22"
+            },
+            {
+              "time": 1,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "you1": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.1667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "guang2": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffff6f"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff40",
+              "curve": 0,
+              "c2": 0.23,
+              "c3": 0.75
+            },
+            {
+              "time": 2.3333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "zuo1": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "yunzuo2": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff22"
+            },
+            {
+              "time": 1,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "you2": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "zi3": {
+          "color": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "zuo2": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "zi1": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "quan2": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.8333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "zi4": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.4,
+              "color": "ffffffba"
+            },
+            {
+              "time": 0.8333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "you3": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "quan3": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.8333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "yunyou1": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff6a"
+            },
+            {
+              "time": 1,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "guang": {
+          "color": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffff6f",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffff6f"
+            },
+            {
+              "time": 0.4,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "zi3": {
+          "scale": [
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "time": 0.1667
+            }
+          ]
+        },
+        "zi2": {
+          "scale": [
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "time": 0.1667
+            }
+          ]
+        },
+        "zi4": {
+          "scale": [
+            {
+              "time": 0.2667
+            },
+            {
+              "time": 0.8333,
+              "x": 1.355,
+              "y": 1.355
+            }
+          ]
+        },
+        "guang": {
+          "scale": [
+            {
+              "time": 0.1667,
+              "x": 0.1,
+              "y": 0.1
+            },
+            {
+              "time": 0.3333,
+              "x": 1.6,
+              "y": 1.6
+            }
+          ]
+        },
+        "guang2": {
+          "rotate": [
+            {
+              "time": 0.2333
+            },
+            {
+              "time": 2.3333,
+              "angle": -90
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.1667,
+              "x": 0.1,
+              "y": 0.1
+            },
+            {
+              "time": 0.3333,
+              "x": 1.6,
+              "y": 1.6
+            }
+          ]
+        },
+        "yunyou1": {
+          "translate": [
+            {
+              "time": 0.2
+            },
+            {
+              "time": 1,
+              "x": 183.46
+            }
+          ]
+        },
+        "yunyou2": {
+          "translate": [
+            {
+              "time": 0.2
+            },
+            {
+              "time": 1,
+              "x": 183.46
+            }
+          ]
+        },
+        "yunzuo1": {
+          "translate": [
+            {
+              "time": 0.2
+            },
+            {
+              "time": 1,
+              "x": -181.38
+            }
+          ]
+        },
+        "yunzuo2": {
+          "translate": [
+            {
+              "time": 0.2
+            },
+            {
+              "time": 1,
+              "x": -181.38
+            }
+          ]
+        },
+        "yuan": {
+          "scale": [
+            {
+              "time": 0.1667,
+              "x": 0.1,
+              "y": 0.1
+            },
+            {
+              "time": 0.3333
+            }
+          ]
+        },
+        "zuo2": {
+          "translate": [
+            {
+              "time": 0.1667,
+              "x": 355.98,
+              "curve": 0.001,
+              "c2": 0.85,
+              "c3": 0.75
+            },
+            {
+              "time": 1
+            }
+          ]
+        },
+        "you3": {
+          "translate": [
+            {
+              "time": 0.1667,
+              "x": -390.74,
+              "curve": 0,
+              "c2": 0.85,
+              "c3": 0.75
+            },
+            {
+              "time": 1
+            }
+          ]
+        },
+        "zuo1": {
+          "translate": [
+            {
+              "time": 0.1667,
+              "x": 168.48,
+              "curve": 0,
+              "c2": 0.84,
+              "c3": 0.75
+            },
+            {
+              "time": 0.8333
+            }
+          ]
+        },
+        "you2": {
+          "translate": [
+            {
+              "time": 0.1667,
+              "x": -210.33,
+              "curve": 0,
+              "c2": 0.87,
+              "c3": 0.75
+            },
+            {
+              "time": 0.8333
+            }
+          ]
+        },
+        "quan1": {
+          "scale": [
+            {
+              "time": 0.1333,
+              "x": 0.1,
+              "y": 0.1
+            },
+            {
+              "time": 0.3
+            }
+          ]
+        }
+      }
+    }
+  }
+}

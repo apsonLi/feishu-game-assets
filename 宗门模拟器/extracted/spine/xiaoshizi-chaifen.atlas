@@ -1,0 +1,146 @@
+
+xiaoshizi-chaifen.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lian
+  rotate: true
+  xy: 135, 22
+  size: 156, 109
+  orig: 158, 109
+  offset: 1, 0
+  index: -1
+mao
+  rotate: true
+  xy: 233, 292
+  size: 220, 230
+  orig: 220, 230
+  offset: 0, 0
+  index: -1
+shenti1
+  rotate: false
+  xy: 0, 315
+  size: 231, 197
+  orig: 231, 213
+  offset: 0, 0
+  index: -1
+shenti2
+  rotate: false
+  xy: 319, 196
+  size: 137, 94
+  orig: 137, 94
+  offset: 0, 0
+  index: -1
+toufa
+  rotate: true
+  xy: 465, 427
+  size: 41, 46
+  orig: 41, 46
+  offset: 0, 0
+  index: -1
+touxiaotui
+  rotate: false
+  xy: 402, 113
+  size: 62, 81
+  orig: 62, 81
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: true
+  xy: 246, 0
+  size: 86, 88
+  orig: 86, 88
+  offset: 0, 0
+  index: -1
+youdatui
+  rotate: true
+  xy: 0, 180
+  size: 133, 159
+  orig: 140, 160
+  offset: 7, 0
+  index: -1
+youer
+  rotate: true
+  xy: 231, 183
+  size: 107, 86
+  orig: 108, 92
+  offset: 0, 0
+  index: -1
+youhoudatui
+  rotate: false
+  xy: 246, 88
+  size: 76, 93
+  orig: 76, 94
+  offset: 0, 0
+  index: -1
+youhoujiao
+  rotate: false
+  xy: 161, 194
+  size: 65, 33
+  orig: 66, 33
+  offset: 0, 0
+  index: -1
+youhouxiaotui
+  rotate: false
+  xy: 161, 229
+  size: 68, 84
+  orig: 68, 84
+  offset: 0, 0
+  index: -1
+youjiao
+  rotate: true
+  xy: 465, 357
+  size: 68, 40
+  orig: 68, 45
+  offset: 0, 0
+  index: -1
+zuodatui
+  rotate: false
+  xy: 0, 19
+  size: 133, 159
+  orig: 140, 160
+  offset: 0, 0
+  index: -1
+zuoer
+  rotate: true
+  xy: 465, 470
+  size: 42, 46
+  orig: 53, 53
+  offset: 11, 0
+  index: -1
+zuohoudatui
+  rotate: false
+  xy: 324, 101
+  size: 76, 93
+  orig: 76, 94
+  offset: 0, 0
+  index: -1
+zuohoujiao
+  rotate: true
+  xy: 458, 221
+  size: 64, 33
+  orig: 66, 33
+  offset: 1, 0
+  index: -1
+zuohouxiaotui
+  rotate: false
+  xy: 336, 15
+  size: 68, 84
+  orig: 68, 84
+  offset: 0, 0
+  index: -1
+zuojiao
+  rotate: true
+  xy: 465, 287
+  size: 68, 40
+  orig: 68, 45
+  offset: 0, 0
+  index: -1
+zuoxiaotui
+  rotate: true
+  xy: 406, 49
+  size: 62, 81
+  orig: 62, 81
+  offset: 0, 0
+  index: -1

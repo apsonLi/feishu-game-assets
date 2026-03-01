@@ -1,0 +1,34 @@
+
+fantilingtong.png
+size: 1944,178
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ftlt - 副本
+  rotate: false
+  xy: 1330, 15
+  size: 614, 163
+  orig: 618, 168
+  offset: 2, 3
+  index: -1
+ftlt
+  rotate: false
+  xy: 1330, 15
+  size: 614, 163
+  orig: 618, 168
+  offset: 2, 3
+  index: -1
+ftlt-1
+  rotate: false
+  xy: 685, 9
+  size: 643, 169
+  orig: 653, 176
+  offset: 5, 3
+  index: -1
+ftlt-2
+  rotate: false
+  xy: 0, 0
+  size: 683, 178
+  orig: 697, 187
+  offset: 7, 4
+  index: -1

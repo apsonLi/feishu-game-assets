@@ -1,0 +1,41 @@
+
+7122.png
+size: 613,238
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/04
+  rotate: true
+  xy: 0, 5
+  size: 233, 333
+  orig: 233, 333
+  offset: 0, 0
+  index: -1
+images/d2
+  rotate: true
+  xy: 577, 101
+  size: 91, 27
+  orig: 98, 33
+  offset: 4, 3
+  index: -1
+images/fazhen
+  rotate: true
+  xy: 335, 0
+  size: 238, 240
+  orig: 240, 242
+  offset: 1, 1
+  index: -1
+images/o
+  rotate: false
+  xy: 577, 61
+  size: 33, 38
+  orig: 40, 40
+  offset: 4, 1
+  index: -1
+images/p
+  rotate: false
+  xy: 577, 194
+  size: 36, 44
+  orig: 44, 44
+  offset: 4, 0
+  index: -1

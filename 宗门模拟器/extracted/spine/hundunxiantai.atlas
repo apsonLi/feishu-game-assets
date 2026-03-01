@@ -1,0 +1,146 @@
+
+hundunxiantai.png
+size: 1798,838
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dian
+  rotate: false
+  xy: 1254, 627
+  size: 28, 28
+  orig: 32, 32
+  offset: 2, 2
+  index: -1
+guang
+  rotate: false
+  xy: 1300, 402
+  size: 451, 436
+  orig: 466, 456
+  offset: 14, 11
+  index: -1
+hu
+  rotate: false
+  xy: 0, 314
+  size: 562, 524
+  orig: 569, 531
+  offset: 4, 4
+  index: -1
+quan1
+  rotate: false
+  xy: 598, 37
+  size: 278, 278
+  orig: 280, 280
+  offset: 1, 1
+  index: -1
+quan2
+  rotate: false
+  xy: 0, 0
+  size: 312, 312
+  orig: 314, 314
+  offset: 1, 1
+  index: -1
+quan3
+  rotate: true
+  xy: 1221, 33
+  size: 367, 370
+  orig: 372, 372
+  offset: 1, 1
+  index: -1
+you1
+  rotate: false
+  xy: 1593, 101
+  size: 154, 77
+  orig: 158, 80
+  offset: 2, 1
+  index: -1
+you2
+  rotate: false
+  xy: 1593, 22
+  size: 154, 77
+  orig: 156, 78
+  offset: 1, 0
+  index: -1
+you3
+  rotate: true
+  xy: 1749, 23
+  size: 155, 49
+  orig: 158, 53
+  offset: 2, 2
+  index: -1
+yuan
+  rotate: false
+  xy: 314, 30
+  size: 282, 282
+  orig: 286, 286
+  offset: 2, 2
+  index: -1
+yunyou1
+  rotate: true
+  xy: 1593, 180
+  size: 220, 100
+  orig: 222, 102
+  offset: 1, 1
+  index: -1
+yunyou2
+  rotate: false
+  xy: 878, 174
+  size: 250, 141
+  orig: 252, 143
+  offset: 1, 1
+  index: -1
+yunzuo1
+  rotate: true
+  xy: 1695, 180
+  size: 220, 100
+  orig: 222, 102
+  offset: 1, 1
+  index: -1
+yunzuo2
+  rotate: false
+  xy: 878, 31
+  size: 249, 141
+  orig: 252, 143
+  offset: 1, 1
+  index: -1
+zi1
+  rotate: false
+  xy: 564, 317
+  size: 655, 166
+  orig: 660, 170
+  offset: 3, 2
+  index: -1
+zi4
+  rotate: false
+  xy: 564, 317
+  size: 655, 166
+  orig: 660, 170
+  offset: 3, 2
+  index: -1
+zi2
+  rotate: false
+  xy: 564, 485
+  size: 688, 170
+  orig: 698, 178
+  offset: 5, 4
+  index: -1
+zi3
+  rotate: false
+  xy: 564, 657
+  size: 734, 181
+  orig: 747, 190
+  offset: 7, 4
+  index: -1
+zuo1
+  rotate: true
+  xy: 1130, 161
+  size: 154, 77
+  orig: 158, 80
+  offset: 2, 1
+  index: -1
+zuo2
+  rotate: true
+  xy: 1129, 4
+  size: 155, 49
+  orig: 158, 53
+  offset: 1, 2
+  index: -1

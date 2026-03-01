@@ -1,0 +1,174 @@
+
+laoshu-da2.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bu
+  rotate: false
+  xy: 304, 47
+  size: 66, 68
+  orig: 70, 68
+  offset: 0, 0
+  index: -1
+lingkou
+  rotate: true
+  xy: 170, 144
+  size: 164, 67
+  orig: 165, 67
+  offset: 0, 0
+  index: -1
+qizi1
+  rotate: false
+  xy: 0, 144
+  size: 168, 365
+  orig: 171, 366
+  offset: 2, 1
+  index: -1
+qizi2
+  rotate: true
+  xy: 304, 117
+  size: 162, 185
+  orig: 162, 185
+  offset: 0, 0
+  index: -1
+qunzihou
+  rotate: false
+  xy: 251, 281
+  size: 165, 79
+  orig: 173, 79
+  offset: 7, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 204, 17
+  size: 125, 98
+  orig: 126, 99
+  offset: 0, 1
+  index: -1
+tou
+  rotate: false
+  xy: 204, 362
+  size: 216, 147
+  orig: 216, 166
+  offset: 0, 19
+  index: -1
+xianglian
+  rotate: true
+  xy: 404, 0
+  size: 55, 36
+  orig: 55, 38
+  offset: 0, 1
+  index: -1
+youdatui
+  rotate: false
+  xy: 239, 188
+  size: 58, 49
+  orig: 59, 49
+  offset: 0, 0
+  index: -1
+youer
+  rotate: true
+  xy: 422, 436
+  size: 73, 84
+  orig: 73, 84
+  offset: 0, 0
+  index: -1
+youhuzi
+  rotate: true
+  xy: 418, 285
+  size: 23, 52
+  orig: 24, 56
+  offset: 0, 4
+  index: -1
+youjiao
+  rotate: true
+  xy: 170, 437
+  size: 35, 25
+  orig: 36, 28
+  offset: 0, 2
+  index: -1
+youpifeng
+  rotate: false
+  xy: 0, 7
+  size: 100, 135
+  orig: 100, 155
+  offset: 0, 0
+  index: -1
+youshou1
+  rotate: true
+  xy: 239, 239
+  size: 40, 62
+  orig: 40, 62
+  offset: 0, 0
+  index: -1
+youshou2
+  rotate: true
+  xy: 170, 310
+  size: 50, 79
+  orig: 53, 79
+  offset: 1, 0
+  index: -1
+youxiaotui
+  rotate: false
+  xy: 239, 146
+  size: 56, 40
+  orig: 57, 45
+  offset: 1, 5
+  index: -1
+zuodatui
+  rotate: true
+  xy: 372, 57
+  size: 58, 49
+  orig: 59, 49
+  offset: 1, 0
+  index: -1
+zuoer
+  rotate: true
+  xy: 422, 365
+  size: 69, 84
+  orig: 74, 84
+  offset: 0, 0
+  index: -1
+zuohuzi
+  rotate: false
+  xy: 170, 381
+  size: 24, 54
+  orig: 24, 54
+  offset: 0, 0
+  index: -1
+zuojiao
+  rotate: true
+  xy: 170, 474
+  size: 35, 26
+  orig: 36, 28
+  offset: 1, 1
+  index: -1
+zuopifeng
+  rotate: false
+  xy: 102, 10
+  size: 100, 132
+  orig: 100, 132
+  offset: 0, 0
+  index: -1
+zuoshou1
+  rotate: false
+  xy: 422, 310
+  size: 83, 53
+  orig: 85, 54
+  offset: 1, 0
+  index: -1
+zuoshou2
+  rotate: false
+  xy: 304, 1
+  size: 40, 44
+  orig: 42, 46
+  offset: 1, 1
+  index: -1
+zuoxiaotui
+  rotate: false
+  xy: 346, 5
+  size: 56, 40
+  orig: 57, 45
+  offset: 0, 5
+  index: -1

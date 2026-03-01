@@ -1,0 +1,76 @@
+
+qingwa-xiao.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shenti
+  rotate: true
+  xy: 317, 27
+  size: 240, 181
+  orig: 251, 184
+  offset: 5, 1
+  index: -1
+tou
+  rotate: false
+  xy: 0, 0
+  size: 278, 186
+  orig: 280, 188
+  offset: 1, 1
+  index: -1
+youhoutuihou
+  rotate: false
+  xy: 205, 269
+  size: 81, 70
+  orig: 83, 72
+  offset: 1, 1
+  index: -1
+youhoutuiqian
+  rotate: false
+  xy: 212, 188
+  size: 103, 79
+  orig: 103, 80
+  offset: 0, 0
+  index: -1
+youqiantuishang
+  rotate: true
+  xy: 0, 276
+  size: 63, 89
+  orig: 96, 148
+  offset: 31, 55
+  index: -1
+youqiantuixia
+  rotate: false
+  xy: 0, 197
+  size: 105, 75
+  orig: 107, 76
+  offset: 2, 1
+  index: -1
+zuohoutuihou
+  rotate: false
+  xy: 288, 269
+  size: 77, 70
+  orig: 79, 72
+  offset: 1, 1
+  index: -1
+zuohoutuiqian
+  rotate: false
+  xy: 107, 190
+  size: 103, 77
+  orig: 103, 80
+  offset: 0, 1
+  index: -1
+zuoqiantuishang
+  rotate: true
+  xy: 91, 274
+  size: 65, 112
+  orig: 89, 118
+  offset: 1, 2
+  index: -1
+zuoqiantuixia
+  rotate: false
+  xy: 367, 269
+  size: 107, 70
+  orig: 107, 73
+  offset: 0, 3
+  index: -1

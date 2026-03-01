@@ -1,0 +1,55 @@
+
+tiancilingtong.png
+size: 714,1059
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+da
+  rotate: false
+  xy: 0, 591
+  size: 662, 233
+  orig: 662, 233
+  offset: 0, 0
+  index: -1
+tclt
+  rotate: false
+  xy: 0, 0
+  size: 639, 187
+  orig: 644, 191
+  offset: 3, 2
+  index: -1
+tclt 拷贝
+  rotate: false
+  xy: 0, 0
+  size: 639, 187
+  orig: 644, 191
+  offset: 3, 2
+  index: -1
+tclt-1
+  rotate: false
+  xy: 0, 189
+  size: 669, 194
+  orig: 680, 200
+  offset: 6, 3
+  index: -1
+tclt-2
+  rotate: false
+  xy: 0, 385
+  size: 711, 204
+  orig: 725, 213
+  offset: 8, 4
+  index: -1
+xiao
+  rotate: true
+  xy: 664, 780
+  size: 279, 50
+  orig: 279, 50
+  offset: 0, 0
+  index: -1
+zhong
+  rotate: false
+  xy: 0, 826
+  size: 662, 233
+  orig: 662, 233
+  offset: 0, 0
+  index: -1

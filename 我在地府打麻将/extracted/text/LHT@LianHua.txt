@@ -1,0 +1,211 @@
+{
+"skeleton": { "hash": "eGRWHxIlqY4", "spine": "4.1.16", "x": -968.78, "y": -141.6, "width": 1920, "height": 1080 },
+"bones": [
+	{ "name": "root", "x": -15.19, "y": 7.59 },
+	{ "name": "LianHua", "parent": "root", "x": 6.41, "y": 390.8, "scaleX": 1.5, "scaleY": 1.5 }
+],
+"slots": [
+	{ "name": "LianHua", "bone": "LianHua", "attachment": "HuangLianHua_00001.081" },
+	{ "name": "莲花台preview", "bone": "root", "color": "ffffff7a" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"LianHua": {
+				"HuangLianHua_00001.001": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.002": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.004": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.005": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.006": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.008": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.009": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.010": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.012": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.013": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.014": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.016": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.017": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.018": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.020": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.021": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.022": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.024": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.025": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.026": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.028": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.029": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.030": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.032": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.033": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.034": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.036": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.037": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.038": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.040": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.041": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.042": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.044": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.045": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.046": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.048": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.049": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.050": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.052": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.053": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.054": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.056": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.057": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.058": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.060": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.061": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.062": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.064": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.065": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.066": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.068": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.069": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.070": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.072": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.073": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.074": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.076": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.077": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.078": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.080": { "width": 1280, "height": 720 },
+				"HuangLianHua_00001.081": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 640, -360, -640, -360, -640, 360, 640, 360 ],
+					"hull": 4
+				}
+			}
+		}
+	}
+],
+"events": {
+	"Loop": {}
+},
+"animations": {
+	"Idle": {
+		"slots": {
+			"LianHua": {
+				"attachment": [
+					{ "name": "HuangLianHua_00001.001" }
+				]
+			}
+		},
+		"bones": {
+			"LianHua": {
+				"translate": [
+					{ "y": 21.16 }
+				],
+				"scale": [
+					{ "x": 1.391, "y": 1.391 }
+				]
+			}
+		}
+	},
+	"In": {
+		"slots": {
+			"LianHua": {
+				"attachment": [
+					{ "name": "HuangLianHua_00001.001" },
+					{ "time": 0.0333, "name": "HuangLianHua_00001.002" },
+					{ "time": 0.0667, "name": "HuangLianHua_00001.004" },
+					{ "time": 0.1, "name": "HuangLianHua_00001.005" },
+					{ "time": 0.1333, "name": "HuangLianHua_00001.006" },
+					{ "time": 0.1667, "name": "HuangLianHua_00001.008" },
+					{ "time": 0.2, "name": "HuangLianHua_00001.009" },
+					{ "time": 0.2333, "name": "HuangLianHua_00001.010" },
+					{ "time": 0.2667, "name": "HuangLianHua_00001.012" },
+					{ "time": 0.3, "name": "HuangLianHua_00001.013" },
+					{ "time": 0.3333, "name": "HuangLianHua_00001.014" },
+					{ "time": 0.3667, "name": "HuangLianHua_00001.016" },
+					{ "time": 0.4, "name": "HuangLianHua_00001.017" },
+					{ "time": 0.4333, "name": "HuangLianHua_00001.018" },
+					{ "time": 0.4667, "name": "HuangLianHua_00001.020" },
+					{ "time": 0.5, "name": "HuangLianHua_00001.021" },
+					{ "time": 0.5333, "name": "HuangLianHua_00001.022" },
+					{ "time": 0.5667, "name": "HuangLianHua_00001.024" },
+					{ "time": 0.6, "name": "HuangLianHua_00001.025" },
+					{ "time": 0.6333, "name": "HuangLianHua_00001.026" },
+					{ "time": 0.6667, "name": "HuangLianHua_00001.028" },
+					{ "time": 0.7, "name": "HuangLianHua_00001.029" },
+					{ "time": 0.7333, "name": "HuangLianHua_00001.030" },
+					{ "time": 0.7667, "name": "HuangLianHua_00001.032" },
+					{ "time": 0.8, "name": "HuangLianHua_00001.033" },
+					{ "time": 0.8333, "name": "HuangLianHua_00001.034" },
+					{ "time": 0.8667, "name": "HuangLianHua_00001.036" },
+					{ "time": 0.9, "name": "HuangLianHua_00001.037" },
+					{ "time": 0.9333, "name": "HuangLianHua_00001.038" },
+					{ "time": 0.9667, "name": "HuangLianHua_00001.040" },
+					{ "time": 1, "name": "HuangLianHua_00001.041" },
+					{ "time": 1.0333, "name": "HuangLianHua_00001.042" },
+					{ "time": 1.0667, "name": "HuangLianHua_00001.044" },
+					{ "time": 1.1, "name": "HuangLianHua_00001.045" },
+					{ "time": 1.1333, "name": "HuangLianHua_00001.046" },
+					{ "time": 1.1667, "name": "HuangLianHua_00001.048" },
+					{ "time": 1.2, "name": "HuangLianHua_00001.049" },
+					{ "time": 1.2333, "name": "HuangLianHua_00001.050" },
+					{ "time": 1.2667, "name": "HuangLianHua_00001.052" },
+					{ "time": 1.3, "name": "HuangLianHua_00001.053" },
+					{ "time": 1.3333, "name": "HuangLianHua_00001.054" },
+					{ "time": 1.3667, "name": "HuangLianHua_00001.056" },
+					{ "time": 1.4, "name": "HuangLianHua_00001.057" },
+					{ "time": 1.4333, "name": "HuangLianHua_00001.058" },
+					{ "time": 1.4667, "name": "HuangLianHua_00001.060" },
+					{ "time": 1.5, "name": "HuangLianHua_00001.061" },
+					{ "time": 1.5333, "name": "HuangLianHua_00001.062" },
+					{ "time": 1.5667, "name": "HuangLianHua_00001.064" },
+					{ "time": 1.6, "name": "HuangLianHua_00001.065" },
+					{ "time": 1.6333, "name": "HuangLianHua_00001.066" },
+					{ "time": 1.6667, "name": "HuangLianHua_00001.068" },
+					{ "time": 1.7, "name": "HuangLianHua_00001.069" },
+					{ "time": 1.7333, "name": "HuangLianHua_00001.070" },
+					{ "time": 1.7667, "name": "HuangLianHua_00001.072" },
+					{ "time": 1.8, "name": "HuangLianHua_00001.073" },
+					{ "time": 1.8333, "name": "HuangLianHua_00001.074" },
+					{ "time": 1.8667, "name": "HuangLianHua_00001.076" },
+					{ "time": 1.9, "name": "HuangLianHua_00001.077" },
+					{ "time": 1.9333, "name": "HuangLianHua_00001.078" },
+					{ "time": 1.9667, "name": "HuangLianHua_00001.080" },
+					{ "time": 2, "name": "HuangLianHua_00001.081" }
+				]
+			}
+		},
+		"bones": {
+			"LianHua": {
+				"translate": [
+					{
+						"y": 21.16,
+						"curve": [ 0.667, 0, 1.333, 0, 0.667, 21.16, 1.333, -103.98 ]
+					},
+					{ "time": 2, "y": -103.98 }
+				],
+				"scale": [
+					{
+						"x": 1.391,
+						"y": 1.391,
+						"curve": [ 0.667, 1.391, 1.333, 1, 0.667, 1.391, 1.333, 1 ]
+					},
+					{ "time": 2 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 2, "name": "Loop" }
+		]
+	},
+	"Loop": {
+		"bones": {
+			"LianHua": {
+				"translate": [
+					{ "y": -103.98 }
+				]
+			}
+		}
+	}
+}
+}

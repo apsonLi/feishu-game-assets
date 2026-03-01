@@ -1,0 +1,97 @@
+
+laohu-da2.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shenti
+  rotate: false
+  xy: 0, 0
+  size: 205, 212
+  orig: 206, 213
+  offset: 0, 1
+  index: -1
+tou
+  rotate: false
+  xy: 269, 234
+  size: 154, 140
+  orig: 154, 141
+  offset: 0, 0
+  index: -1
+xianglian
+  rotate: false
+  xy: 269, 120
+  size: 127, 112
+  orig: 127, 112
+  offset: 0, 0
+  index: -1
+yaodai1
+  rotate: false
+  xy: 269, 376
+  size: 204, 106
+  orig: 204, 106
+  offset: 0, 0
+  index: -1
+yaodai2
+  rotate: false
+  xy: 425, 193
+  size: 87, 135
+  orig: 89, 135
+  offset: 0, 0
+  index: -1
+youbi
+  rotate: false
+  xy: 0, 214
+  size: 131, 268
+  orig: 134, 291
+  offset: 3, 19
+  index: -1
+youdatui
+  rotate: true
+  xy: 398, 119
+  size: 72, 86
+  orig: 73, 86
+  offset: 1, 0
+  index: -1
+youjiao
+  rotate: true
+  xy: 475, 407
+  size: 75, 35
+  orig: 79, 36
+  offset: 0, 0
+  index: -1
+youxiaotui
+  rotate: false
+  xy: 207, 161
+  size: 60, 56
+  orig: 61, 57
+  offset: 1, 0
+  index: -1
+zuobi
+  rotate: false
+  xy: 133, 219
+  size: 134, 263
+  orig: 134, 268
+  offset: 0, 0
+  index: -1
+zuodatui
+  rotate: true
+  xy: 269, 46
+  size: 72, 86
+  orig: 73, 86
+  offset: 0, 0
+  index: -1
+zuojiao
+  rotate: true
+  xy: 475, 330
+  size: 75, 35
+  orig: 79, 36
+  offset: 4, 0
+  index: -1
+zuoxiaotui
+  rotate: false
+  xy: 207, 103
+  size: 60, 56
+  orig: 61, 57
+  offset: 0, 0
+  index: -1

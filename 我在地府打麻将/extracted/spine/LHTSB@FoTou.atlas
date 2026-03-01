@@ -1,0 +1,187 @@
+LHTSB@FoTou.png
+size:2035,2035
+filter:Linear,Linear
+scale:0.75
+BG_FoTou_Eye
+bounds:2,1366,779,186
+BG_FoTou_YinJi
+bounds:260,1771,150,142
+HeYe (1)
+bounds:1095,1032,337,342
+rotate:90
+HeYe (10)
+bounds:1012,1695,242,164
+HeYe (11)
+bounds:1525,1715,178,170
+HeYe (12)
+bounds:1256,1604,185,260
+rotate:90
+HeYe (13)
+bounds:1863,1963,141,63
+HeYe (14)
+bounds:1429,1926,98,73
+HeYe (15)
+bounds:1529,1887,215,73
+HeYe (16)
+bounds:195,1595,335,152
+offsets:0,0,342,152
+HeYe (17)
+bounds:420,1026,352,338
+offsets:3,0,355,338
+HeYe (18)
+bounds:1151,1934,65,276
+rotate:90
+HeYe (19)
+bounds:1780,1922,80,96
+HeYe (2)
+bounds:1590,1962,188,56
+HeYe (20)
+bounds:2,1074,416,290
+HeYe (21)
+bounds:757,1937,62,392
+rotate:90
+HeYe (3)
+bounds:1293,1791,230,133
+HeYe (4)
+bounds:714,1713,296,149
+offsets:15,0,311,149
+HeYe (5)
+bounds:541,1877,109,195
+rotate:90
+HeYe (6)
+bounds:1765,1208,296,261
+rotate:90
+HeYe (7)
+bounds:412,1749,300,126
+HeYe (8)
+bounds:2,1654,175,191
+rotate:90
+HeYe (9)
+bounds:1518,1506,335,187
+LianHua (1)
+bounds:783,1294,233,310
+rotate:90
+LianHua (2)
+bounds:1129,1371,231,308
+rotate:90
+LianHua (3)
+bounds:1439,1262,242,324
+rotate:90
+LianHuaBao (1)
+bounds:1746,1846,74,287
+offsets:0,16,74,303
+rotate:90
+LianHuaBao (2)
+bounds:2,1831,83,256
+offsets:3,0,86,256
+rotate:90
+LianHuaBao (3)
+bounds:274,1915,71,265
+rotate:90
+LianHuaBao (4)
+bounds:738,1864,71,272
+offsets:0,0,71,283
+rotate:90
+LianHuaBao (5)
+bounds:2,1916,70,270
+rotate:90
+LianHuaBao (6)
+bounds:1012,1861,71,279
+rotate:90
+LianHuaHalf1
+bounds:833,1529,164,294
+rotate:90
+LianHuaHalf2
+bounds:1705,1695,149,306
+rotate:90
+LianHuaHalf3
+bounds:532,1554,157,299
+rotate:90
+光条 (1)
+bounds:2,2028,5,542
+rotate:90
+光条 (10)
+bounds:546,2028,5,542
+rotate:90
+光条 (11)
+bounds:755,2001,8,803
+rotate:90
+光条 (12)
+bounds:2,1988,11,753
+rotate:90
+光条 (13)
+bounds:1090,2028,5,421
+rotate:90
+光条 (15)
+bounds:2,2021,5,731
+rotate:90
+光条 (2)
+bounds:570,2013,6,803
+rotate:90
+光条 (3)
+bounds:2,2004,7,751
+rotate:90
+光条 (4)
+bounds:1513,2028,5,421
+rotate:90
+光条 (5)
+bounds:735,2021,5,199
+rotate:90
+光条 (6)
+bounds:936,2021,5,725
+rotate:90
+光条 (7)
+bounds:2,2014,5,566
+rotate:90
+光条 (8)
+bounds:1375,2011,8,213
+rotate:90
+光条 (9)
+bounds:1663,2020,6,198
+rotate:90
+手指01
+bounds:2,705,319,983
+offsets:2,0,321,983
+rotate:90
+手指02
+bounds:987,570,329,716
+rotate:90
+手指03
+bounds:2,331,372,663
+offsets:13,0,385,680
+rotate:90
+手指05
+bounds:1439,901,305,531
+rotate:90
+波纹
+bounds:667,242,1283,326
+
+LHTSB@FoTou_2.png
+size:2028,2028
+filter:Linear,Linear
+scale:0.75
+BG_FoTou3
+bounds:2,710,1064,1316
+BG_FoTouCe
+bounds:1068,950,1076,931
+rotate:90
+BG_FoTou_Eye2
+bounds:2,304,989,404
+手
+bounds:1068,127,821,958
+offsets:0,0,821,1010
+rotate:90
+
+LHTSB@FoTou_3.png
+size:1206,1206
+filter:Linear,Linear
+scale:0.75
+FoShouHe
+bounds:2,2,458,1202
+LongMen
+bounds:462,471,733,527
+rotate:90
+手指04
+bounds:462,18,451,660
+offsets:4,0,455,663
+rotate:90

@@ -1,0 +1,76 @@
+
+chunyangzhiti.png
+size: 1399,534
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 737, 227
+  size: 660, 179
+  orig: 664, 183
+  offset: 2, 2
+  index: -1
+4
+  rotate: false
+  xy: 737, 227
+  size: 660, 179
+  orig: 664, 183
+  offset: 2, 2
+  index: -1
+2
+  rotate: false
+  xy: 0, 26
+  size: 690, 184
+  orig: 702, 192
+  offset: 6, 4
+  index: -1
+3
+  rotate: false
+  xy: 0, 212
+  size: 735, 194
+  orig: 749, 203
+  offset: 7, 4
+  index: -1
+da
+  rotate: false
+  xy: 737, 120
+  size: 662, 105
+  orig: 664, 107
+  offset: 1, 1
+  index: -1
+heng1
+  rotate: false
+  xy: 0, 13
+  size: 244, 11
+  orig: 246, 13
+  offset: 1, 1
+  index: -1
+heng2
+  rotate: false
+  xy: 0, 0
+  size: 244, 11
+  orig: 246, 13
+  offset: 1, 1
+  index: -1
+xiao
+  rotate: false
+  xy: 899, 511
+  size: 279, 23
+  orig: 281, 25
+  offset: 1, 1
+  index: -1
+yun
+  rotate: false
+  xy: 0, 408
+  size: 897, 126
+  orig: 899, 128
+  offset: 1, 1
+  index: -1
+zhong
+  rotate: false
+  xy: 692, 13
+  size: 662, 105
+  orig: 664, 107
+  offset: 1, 1
+  index: -1

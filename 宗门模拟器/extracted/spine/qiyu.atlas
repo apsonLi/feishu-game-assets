@@ -1,0 +1,69 @@
+
+qiyu.png
+size: 2017,351
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/dianliang_gy1
+  rotate: false
+  xy: 1310, 7
+  size: 43, 43
+  orig: 51, 51
+  offset: 4, 4
+  index: -1
+images/dianliang_gy2
+  rotate: false
+  xy: 1892, 16
+  size: 93, 93
+  orig: 93, 93
+  offset: 0, 0
+  index: -1
+images/dianliang_gy3
+  rotate: false
+  xy: 1892, 111
+  size: 113, 114
+  orig: 115, 114
+  offset: 1, 0
+  index: -1
+images/dianliang_lizi1
+  rotate: false
+  xy: 1355, 18
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+images/dianliangquan
+  rotate: false
+  xy: 1892, 227
+  size: 125, 124
+  orig: 125, 124
+  offset: 0, 0
+  index: -1
+images/zi2
+  rotate: false
+  xy: 682, 28
+  size: 626, 323
+  orig: 864, 521
+  offset: 129, 100
+  index: -1
+images/zi3
+  rotate: false
+  xy: 0, 0
+  size: 680, 351
+  orig: 864, 521
+  offset: 99, 89
+  index: -1
+images/zi4
+  rotate: false
+  xy: 1310, 52
+  size: 580, 299
+  orig: 864, 521
+  offset: 152, 110
+  index: -1
+images/zi1
+  rotate: false
+  xy: 1310, 52
+  size: 580, 299
+  orig: 864, 521
+  offset: 152, 110
+  index: -1

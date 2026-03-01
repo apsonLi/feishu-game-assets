@@ -1,0 +1,167 @@
+
+xiantiandaozhong.png
+size: 1256,1121
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+da
+  rotate: true
+  xy: 361, 459
+  size: 662, 105
+  orig: 664, 107
+  offset: 1, 1
+  index: -1
+dian
+  rotate: false
+  xy: 186, 412
+  size: 38, 38
+  orig: 42, 42
+  offset: 2, 2
+  index: -1
+guangquan
+  rotate: true
+  xy: 0, 10
+  size: 394, 321
+  orig: 415, 399
+  offset: 5, 75
+  index: -1
+quan1
+  rotate: false
+  xy: 944, 638
+  size: 312, 312
+  orig: 314, 314
+  offset: 1, 1
+  index: -1
+quan1-shi
+  rotate: false
+  xy: 944, 324
+  size: 312, 312
+  orig: 314, 314
+  offset: 1, 1
+  index: -1
+quan2
+  rotate: false
+  xy: 575, 580
+  size: 367, 370
+  orig: 372, 372
+  offset: 1, 1
+  index: -1
+quan2-shi
+  rotate: false
+  xy: 323, 55
+  size: 370, 370
+  orig: 372, 372
+  offset: 1, 1
+  index: -1
+toumingyun1
+  rotate: true
+  xy: 1077, 26
+  size: 296, 96
+  orig: 308, 100
+  offset: 7, 2
+  index: -1
+toumingyun2
+  rotate: true
+  xy: 979, 26
+  size: 296, 96
+  orig: 308, 100
+  offset: 5, 2
+  index: -1
+x1
+  rotate: false
+  xy: 226, 412
+  size: 37, 38
+  orig: 44, 44
+  offset: 3, 3
+  index: -1
+x2
+  rotate: false
+  xy: 323, 0
+  size: 53, 53
+  orig: 59, 59
+  offset: 3, 3
+  index: -1
+x3
+  rotate: false
+  xy: 378, 1
+  size: 52, 52
+  orig: 56, 59
+  offset: 1, 4
+  index: -1
+x4
+  rotate: true
+  xy: 575, 449
+  size: 55, 181
+  orig: 113, 221
+  offset: 55, 3
+  index: -1
+xiao
+  rotate: false
+  xy: 265, 427
+  size: 279, 23
+  orig: 281, 25
+  offset: 1, 1
+  index: -1
+yueliang
+  rotate: true
+  xy: 695, 13
+  size: 267, 282
+  orig: 272, 286
+  offset: 2, 2
+  index: -1
+yunyou
+  rotate: false
+  xy: 695, 506
+  size: 243, 72
+  orig: 249, 78
+  offset: 3, 3
+  index: -1
+yunzuo
+  rotate: true
+  xy: 758, 282
+  size: 222, 160
+  orig: 230, 166
+  offset: 3, 3
+  index: -1
+zhong
+  rotate: true
+  xy: 468, 459
+  size: 662, 105
+  orig: 664, 107
+  offset: 1, 1
+  index: -1
+zi
+  rotate: false
+  xy: 575, 952
+  size: 640, 169
+  orig: 646, 173
+  offset: 3, 2
+  index: -1
+zi1
+  rotate: false
+  xy: 575, 952
+  size: 640, 169
+  orig: 646, 173
+  offset: 3, 2
+  index: -1
+zi4
+  rotate: false
+  xy: 575, 952
+  size: 640, 169
+  orig: 646, 173
+  offset: 3, 2
+  index: -1
+zi2
+  rotate: true
+  xy: 186, 452
+  size: 669, 173
+  orig: 682, 181
+  offset: 7, 4
+  index: -1
+zi3
+  rotate: true
+  xy: 0, 406
+  size: 715, 184
+  orig: 728, 193
+  offset: 6, 4
+  index: -1

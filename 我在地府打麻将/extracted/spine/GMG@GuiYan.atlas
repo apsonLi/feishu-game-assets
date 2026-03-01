@@ -1,0 +1,15 @@
+GMG@GuiYan.png
+size:1208,1208
+filter:Linear,Linear
+GY
+bounds:2,65,197,189
+GYZZ
+bounds:2,256,933,950
+offsets:1,0,934,950
+GY柱1
+bounds:937,660,156,161
+offsets:0,0,157,162
+GY顶1
+bounds:937,823,383,269
+offsets:1,7,384,276
+rotate:90

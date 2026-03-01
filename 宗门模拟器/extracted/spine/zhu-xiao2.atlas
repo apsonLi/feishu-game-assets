@@ -1,0 +1,90 @@
+
+zhu-xiao2.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+maofa
+  rotate: false
+  xy: 317, 345
+  size: 144, 162
+  orig: 150, 162
+  offset: 5, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 0, 212
+  size: 315, 295
+  orig: 317, 313
+  offset: 1, 1
+  index: -1
+tou
+  rotate: false
+  xy: 0, 1
+  size: 315, 209
+  orig: 317, 339
+  offset: 1, 11
+  index: -1
+weiba
+  rotate: true
+  xy: 317, 175
+  size: 168, 120
+  orig: 168, 120
+  offset: 0, 0
+  index: -1
+youdatui
+  rotate: false
+  xy: 317, 32
+  size: 65, 65
+  orig: 65, 65
+  offset: 0, 0
+  index: -1
+youjiao
+  rotate: true
+  xy: 384, 37
+  size: 60, 30
+  orig: 61, 30
+  offset: 0, 0
+  index: -1
+youxiaotui
+  rotate: false
+  xy: 439, 276
+  size: 58, 67
+  orig: 58, 67
+  offset: 0, 0
+  index: -1
+youya
+  rotate: true
+  xy: 317, 99
+  size: 74, 100
+  orig: 74, 111
+  offset: 0, 0
+  index: -1
+zuodatui
+  rotate: false
+  xy: 416, 7
+  size: 65, 65
+  orig: 65, 65
+  offset: 0, 0
+  index: -1
+zuojiao
+  rotate: false
+  xy: 317, 0
+  size: 60, 30
+  orig: 61, 30
+  offset: 1, 0
+  index: -1
+zuoxiaotui
+  rotate: false
+  xy: 439, 207
+  size: 58, 67
+  orig: 58, 67
+  offset: 0, 0
+  index: -1
+zuoya
+  rotate: false
+  xy: 419, 74
+  size: 73, 99
+  orig: 73, 99
+  offset: 0, 0
+  index: -1
